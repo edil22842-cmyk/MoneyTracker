@@ -34,11 +34,12 @@ jobs:
         run: sdkmanager "platforms;android-36" "build-tools;36.0.0"
 
       - name: Build debug APK
+        working-directory: MoneyTracker-Android
         run: gradle :app:assembleDebug
-
+        
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: MoneyTracker-debug-apk
-          path: app/build/outputs/apk/debug/app-debug.apk
+          path: MoneyTracker-Android/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
