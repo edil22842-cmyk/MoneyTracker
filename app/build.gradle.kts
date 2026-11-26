@@ -5,8 +5,6 @@ plugins {
     id("org.jetbrains.kotlin.plugin.compose")
     id("com.google.gms.google-services")
 }
-
-android {
     namespace = "com.moneytracker.app"
     compileSdk = 36
 
