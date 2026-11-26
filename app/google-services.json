@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "254588281292",
+    "project_id": "vibecode112-45736",
+    "storage_bucket": "vibecode112-45736.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:254588281292:android:b012bda4e8fabc92233d69",
+        "android_client_info": {
+          "package_name": "com.moneytracker.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCNhFWCGyjnm2SoUkNheUN14m2MJegwNkU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
